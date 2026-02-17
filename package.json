@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@azure/openai": "2.0.0-beta.3"
+  }
+}
